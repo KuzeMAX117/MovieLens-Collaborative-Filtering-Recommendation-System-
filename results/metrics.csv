@@ -1,0 +1,3 @@
+﻿algorithm,rmse,mae,similarity_seconds,prediction_seconds
+User-based CF,0.9418,0.7352,0.1349,0.4973
+Item-based CF,0.9447,0.7384,0.1728,0.4772
